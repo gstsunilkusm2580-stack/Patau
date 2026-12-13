@@ -1,0 +1,7 @@
+{
+  "name": "Nagar Pathau",
+  "description": "A local ride-booking service providing safe and affordable motorcycle and auto-rickshaw transport within Barbardiya Municipality.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
